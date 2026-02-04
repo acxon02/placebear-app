@@ -1,0 +1,21 @@
+# Entorno virtual
+venv/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Cache
+__pycache__/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Archivos generados
+*.jpg
+*.png
+
+# VS Code
+.vscode/
